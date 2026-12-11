@@ -24,6 +24,7 @@ Windows
 - [Tera Term](https://teratermproject.github.io/) - Terminal emulator with a macro language, serial and TCP.
 - [RealTerm](https://realterm.sourceforge.io/) - Terminal for binary data, hex display, capture to file, port sniffing with two ports.
 - [CoolTerm](https://freeware.the-meiers.org/) - Simple serial terminal for Windows, macOS and Linux, hex view, logging.
+- [SerialTT](https://github.com/train7-chw/SerialTT) - Free, portable Windows serial terminal and hardware debugging suite with 24-bit ANSI/VT100, 24 macros with auto-CRC, Modbus RTU tester, automation scripts, record/replay, 4-channel plotter, CRC analyzer, and 4-port logic/timing analyzer.
 - [Termite](https://www.compuphase.com/software_termite.htm) - Small RS-232 terminal with a message-oriented view.
 - [Hercules SETUP utility](https://www.hw-group.com/software/hercules-setup-utility) - Serial, TCP client/server and UDP terminal in one window.
 - [YAT](https://sourceforge.net/projects/y-a-terminal/) - Terminal with predefined commands, binary and text modes, scripting.
