@@ -40,6 +40,7 @@ Linux and macOS
 - [CuteCom](https://gitlab.com/cutecom/cutecom) - Graphical terminal for Linux and macOS.
 - [moserial](https://wiki.gnome.org/Apps/Moserial) - GNOME serial terminal.
 - [Serial](https://www.decisivetactics.com/products/serial/) - macOS terminal with built-in drivers for most USB-serial adapters (commercial).
+- [DartShell](https://dartshell.com/blogs/mac-serial-console) - macOS terminal with USB-serial console and saved SSH sessions (serial requires Pro).
 
 ## Browser-based tools
 
